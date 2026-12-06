@@ -1,7 +1,7 @@
 # 💫 About Me
 
 **🔭 Current Focus**  
-I am currently working on **building core projects in Python** and **mastering Git fundamentals** -**next step DSA Basics and Web development"**
+I am currently working on **QSkill remote internship**
 
 **👯 Collaboration Goals**  
 I am actively looking to collaborate on **beginner-friendly open-source software** and **Python utility tools**.
