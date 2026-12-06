@@ -1,7 +1,7 @@
 # 💫 About Me
 
 **🔭 Current Focus**  
-I am currently working on **QSkill remote internship**
+I am currently working on **QSkill remote internship.**
 
 **👯 Collaboration Goals**  
 I am actively looking to collaborate on **beginner-friendly open-source software** and **Python utility tools**.
