@@ -32,15 +32,15 @@ Ask me about **Python fundamentals**, **Object-Oriented Programming (OOP) concep
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/Nagaraj ys) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/glxssy._.04) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/nagaraj-ys-50a16a422) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/NAGARAJ YS) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:nagaraj.kondlur@gmail.com) 
 
 # 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=plastic&logo=python&logoColor=ffdd54)
+![Python](https://shields.io)
 ![HTML5](https://shields.io)
 ![CSS3](https://shields.io)
 ![NumPy](https://shields.io)
 ![Pandas](https://shields.io)
 ![Matplotlib](https://shields.io)
 ![Seaborn](https://shields.io)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=plastic&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=plastic&logo=github&logoColor=white)
+![Git](https://shields.io)
+![GitHub](https://shields.io)
 
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.shion.dev/api?username=Nagarajys&theme=codeSTACKr&hide_border=false&include_all_commits=true&count_private=true)<br/>
